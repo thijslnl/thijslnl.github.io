@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thijslnl: projects</title>
+<meta name="description" content="Side projects by thijslnl: sports data, open government data and self-hosted tools.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5c4d'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#f7f8f6;--ink:#18211e;--soft:#56625d;--line:#d5dcd7;--accent:#1d5c4d}
+@media(prefers-color-scheme:dark){:root{--bg:#121816;--ink:#e8eeea;--soft:#9eaca5;--line:#2c3733;--accent:#7fd0b8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,footer{max-width:46rem;margin:auto;padding:0 1.25rem}
+header{padding:4.5rem 0 1.5rem}
+h1{font-size:clamp(2.2rem,7vw,3.25rem);line-height:1.1;letter-spacing:-.03em;margin:0 0 .75rem}
+header p{font-size:1.2rem;color:var(--soft);margin:0;max-width:34rem}
+h2{font-size:1.3rem;letter-spacing:-.01em;margin:3rem 0 .25rem}
+.note{color:var(--soft);margin:0 0 1rem}
+article{border-top:1px solid var(--line);padding:1.25rem 0}
+h3{font-size:1.1rem;margin:0}
+article p{margin:.3rem 0 0}
+.tech{color:var(--soft);font-size:.925rem}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.links a{margin-right:1.25rem}
+footer{color:var(--soft);padding-top:2rem;padding-bottom:4rem;font-size:.925rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>thijslnl</h1>
+<p>Side projects: sports data, open government data and tools I run on my own server.</p>
+</header>
+
+<section aria-labelledby="open">
+<h2 id="open">Open source</h2>
+<p class="note">Code you can read on GitHub.</p>
+<article>
+<h3>Lombirdi</h3>
+<p>Tracks a lineal title passed between the five NFL bird teams: Cardinals, Eagles, Falcons, Seahawks and Ravens. A scheduled job refreshes the data.</p>
+<p class="tech">HTML, JavaScript, Python, GitHub Actions</p>
+<p class="links"><a href="https://lombirdi.com">Visit lombirdi.com</a> <a href="https://github.com/thijslnl/lombirdi">Lombirdi source</a></p>
+</article>
+<article>
+<h3>ODINMNControl</h3>
+<p>A small web panel for monitoring ODIN wallets and masternodes. From 2018, no longer developed.</p>
+<p class="tech">PHP</p>
+<p class="links"><a href="https://github.com/thijslnl/ODINMNControl">ODINMNControl source</a></p>
+</article>
+</section>
+
+<section aria-labelledby="private">
+<h2 id="private">Private projects</h2>
+<p class="note">The source for these is not public.</p>
+<article>
+<h3>Tweede Kamer tracker</h3>
+<p>Shows how members and parties of the Dutch House of Representatives vote, and how often they attend, based on parliament's open data.</p>
+<p class="tech">TypeScript, SvelteKit, SQLite</p>
+</article>
+<article>
+<h3>Triathlon coach</h3>
+<p>A training dashboard that reads Garmin files, charts trends and gives AI-assisted training advice. Includes a strength-training web app and a read-only MCP server.</p>
+<p class="tech">Python, Streamlit, Claude API</p>
+</article>
+<article>
+<h3>Budget app</h3>
+<p>Sorts bank transactions into categories, reads shopping receipts and follows budgets and savings goals.</p>
+<p class="tech">Python, Streamlit, SQLite, XGBoost</p>
+</article>
+<article>
+<h3>Fake Stream</h3>
+<p>A phone camera overlay that pretends you are live to more than a hundred thousand viewers, with a generated chat.</p>
+<p class="tech">Python, FastAPI, JavaScript</p>
+</article>
+</section>
+</main>
+<footer><a href="https://github.com/thijslnl">thijslnl on GitHub</a></footer>
+</body>
+</html>
